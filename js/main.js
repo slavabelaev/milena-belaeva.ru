@@ -122,7 +122,7 @@
 
   function safeUrl(href) {
     try {
-      var url = new URL(href, "https://milena-belaeva.ru");
+      var url = new URL(href, "https://milena-belyaeva.ru");
       if (url.protocol !== "http:" && url.protocol !== "https:" && url.protocol !== "mailto:" && url.protocol !== "tel:") {
         return "";
       }

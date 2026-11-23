@@ -1,4 +1,4 @@
-# milena-belaeva.ru
+# milena-belyaeva.ru
 
 Сайт-визитка Милены Романовны Беляевой. Одна страница, без сборки: GitHub Pages отдаёт файлы из корня ветки `main`.
 
@@ -81,8 +81,8 @@ python3 -m http.server 8080
 
 ## Домен и GitHub Pages
 
-Файл `CNAME` уже содержит `milena-belaeva.ru`.
+Файл `CNAME` уже содержит `milena-belyaeva.ru`.
 
-В репозитории: Settings → Pages → Branch `main`, папка `/ (root)`. В поле Custom domain будет `milena-belaeva.ru`. После того как сертификат выпустится, включите Enforce HTTPS.
+В репозитории: Settings → Pages → Branch `main`, папка `/ (root)`. В поле Custom domain будет `milena-belyaeva.ru`. После того как сертификат выпустится, включите Enforce HTTPS.
 
-У регистратора домена для корня `milena-belaeva.ru` нужны четыре A-записи на адреса, которые показывает GitHub в настройках Pages (сейчас это `185.199.108.153`, `185.199.109.153`, `185.199.110.153`, `185.199.111.153`). Если заводите `www`, для него — CNAME на `<username>.github.io`. Актуальные адреса лучше сверить с [документацией GitHub](https://docs.github.com/en/pages/configuring-a-custom-domain-for-your-github-pages-site/managing-a-custom-domain-for-your-github-pages-site).
+У регистратора домена для корня `milena-belyaeva.ru` нужны четыре A-записи на адреса, которые показывает GitHub в настройках Pages (сейчас это `185.199.108.153`, `185.199.109.153`, `185.199.110.153`, `185.199.111.153`). Если заводите `www`, для него — CNAME на `<username>.github.io`. Актуальные адреса лучше сверить с [документацией GitHub](https://docs.github.com/en/pages/configuring-a-custom-domain-for-your-github-pages-site/managing-a-custom-domain-for-your-github-pages-site).
